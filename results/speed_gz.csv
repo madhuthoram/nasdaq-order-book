@@ -1,0 +1,40 @@
+command,round,name,value
+parse,1,bytes,8.25141e+09
+parse,1,read_seconds,10.5345
+parse,1,work_seconds,1.41396
+parse,1,messages,2.68745e+08
+parse,1,million_messages_per_second,190.066
+parse,1,ns_per_message,5.26134
+parse,1,peak_memory_mb,6.99597
+book fast,1,read_seconds,10.3184
+book fast,1,work_seconds,20.2975
+book fast,1,messages,2.68745e+08
+book fast,1,million_messages_per_second,13.2403
+book fast,1,ns_per_message,75.527
+book fast,1,peak_memory_mb,168.362
+book fast,2,read_seconds,10.4383
+book fast,2,work_seconds,21.0895
+book fast,2,messages,2.68745e+08
+book fast,2,million_messages_per_second,12.7431
+book fast,2,ns_per_message,78.474
+book fast,2,peak_memory_mb,169.312
+parse,2,bytes,8.25141e+09
+parse,2,read_seconds,10.2795
+parse,2,work_seconds,1.40165
+parse,2,messages,2.68745e+08
+parse,2,million_messages_per_second,191.735
+parse,2,ns_per_message,5.21553
+parse,2,peak_memory_mb,6.99597
+parse,3,bytes,8.25141e+09
+parse,3,read_seconds,10.1438
+parse,3,work_seconds,1.38506
+parse,3,messages,2.68745e+08
+parse,3,million_messages_per_second,194.031
+parse,3,ns_per_message,5.15382
+parse,3,peak_memory_mb,6.99597
+book fast,3,read_seconds,10.3942
+book fast,3,work_seconds,20.3859
+book fast,3,messages,2.68745e+08
+book fast,3,million_messages_per_second,13.1829
+book fast,3,ns_per_message,75.8558
+book fast,3,peak_memory_mb,168.804

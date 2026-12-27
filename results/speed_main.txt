@@ -1,0 +1,42 @@
+command                      name                                 median       lowest      highest
+parse                        bytes                           8.25141e+09  8.25141e+09  8.25141e+09
+parse                        read_seconds                        1.00088     0.900989       1.0189
+parse                        work_seconds                        1.50666      1.47936      1.51789
+parse                        messages                        2.68745e+08  2.68745e+08  2.68745e+08
+parse                        million_messages_per_second         178.371      177.051      181.663
+parse                        ns_per_message                       5.6063      5.50469      5.64808
+parse                        peak_memory_mb                      6.94682      6.94682      6.94682
+book fast                    read_seconds                        1.45647      1.44461      1.50136
+book fast                    work_seconds                        21.0333      19.9581      21.3496
+book fast                    messages                        2.68745e+08  2.68745e+08  2.68745e+08
+book fast                    million_messages_per_second         12.7771      12.5878      13.4655
+book fast                    ns_per_message                      78.2648       74.264      79.4418
+book fast                    peak_memory_mb                      168.673      168.378      169.247
+book standard_library        read_seconds                        1.62593      1.58855      1.71618
+book standard_library        work_seconds                        62.5961      58.9646      64.1529
+book standard_library        messages                        2.68745e+08  2.68745e+08  2.68745e+08
+book standard_library        million_messages_per_second         4.29331      4.18913      4.55773
+book standard_library        ns_per_message                       232.92      219.407      238.713
+book standard_library        peak_memory_mb                      199.361      193.069       206.52
+book simple                  read_seconds                        1.65228      1.56879      1.70248
+book simple                  work_seconds                        108.535      99.5638      109.094
+book simple                  messages                        2.68745e+08  2.68745e+08  2.68745e+08
+book simple                  million_messages_per_second         2.47612      2.46343      2.69922
+book simple                  ns_per_message                      403.857      370.477      405.938
+book simple                  peak_memory_mb                      252.559       241.32      265.765
+all books ended the day in the same state: ad14d4bc988a7ecb
+command                      name                                 median       lowest      highest
+parse                        bytes                           8.25141e+09  8.25141e+09  8.25141e+09
+parse                        read_seconds                        10.2795      10.1438      10.5345
+parse                        work_seconds                        1.40165      1.38506      1.41396
+parse                        messages                        2.68745e+08  2.68745e+08  2.68745e+08
+parse                        million_messages_per_second         191.735      190.066      194.031
+parse                        ns_per_message                      5.21553      5.15382      5.26134
+parse                        peak_memory_mb                      6.99597      6.99597      6.99597
+book fast                    read_seconds                        10.3942      10.3184      10.4383
+book fast                    work_seconds                        20.3859      20.2975      21.0895
+book fast                    messages                        2.68745e+08  2.68745e+08  2.68745e+08
+book fast                    million_messages_per_second         13.1829      12.7431      13.2403
+book fast                    ns_per_message                      75.8558       75.527       78.474
+book fast                    peak_memory_mb                      168.804      168.362      169.312
+all books ended the day in the same state: ad14d4bc988a7ecb

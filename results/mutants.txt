@@ -1,0 +1,114 @@
+caught by books_san (hangs)  fast_book.hpp: if (++used_ * 2 > slots_.size()) grow();  ->  ++used_;
+caught by books_san          fast_book.hpp: if (from_home >= from_hole)  ->  if (from_home > from_hole)
+caught by books_san          fast_book.hpp: if (from_home >= from_hole)  ->  if (true)
+caught by books_san          fast_book.hpp: if (from_home >= from_hole)  ->  if (false)
+caught by books_san          fast_book.hpp: slots_[hole] = slots_[i]; hole = i;  ->  slots_[hole] = slots_[i]; hole = i; break;
+caught by books_san (hangs)  fast_book.hpp: slots_[hole].shares = 0;  ->  slots_[hole].ref = 0;
+caught by books_san          fast_book.hpp: --used_;  ->  (removed)
+caught by books_san          fast_book.hpp: return (i + 1) & mask();  ->  return i + 1;
+caught by books_san          fast_book.hpp: if (slots_[i].ref == ref) return &slots_[i];  ->  if (uint32_t(slots_[i].ref) == uint32_t(ref)) return &slots_[i];
+caught by books_san          fast_book.hpp: + position % 8;  ->  + position % 16;
+caught by books_san          fast_book.hpp: for (const Order& o : old) if (o.shares) place(o);  ->  for (const Order& o : old) if (o.shares > 1) place(o);
+caught by books_san          fast_book.hpp: std::prev(at)->key >= key; --at)  ->  std::prev(at)->key > key; --at)
+caught by books_san          fast_book.hpp: std::lower_bound(levels_.begin(), at, key,  ->  std::lower_bound(levels_.begin(), at - 2, key,
+caught by books_san          fast_book.hpp: std::lower_bound(levels_.begin(), at, key,  ->  std::lower_bound(levels_.begin() + 1, at, key,
+caught by books_san          fast_book.hpp: return level.key < k; }  ->  return level.key <= k; }
+caught by books_san          fast_book.hpp: if (level != levels_.end() && level->key == key) {  ->  if (level->key == key) {
+caught by books_san          fast_book.hpp: if (level != levels_.end() && level->key == key) {  ->  if (false) {
+caught by books_san          fast_book.hpp: level->orders++;  ->  (removed)
+caught by books_san          fast_book.hpp: if (level->orders == 0) levels_.erase  ->  if (level->shares < 5) levels_.erase
+caught by books_san          fast_book.hpp: if (level->orders == 0) levels_.erase  ->  if (false) levels_.erase
+caught by books_san          fast_book.hpp: level->shares -= shares;  ->  (removed)
+caught by books_san          fast_book.hpp: level->orders -= order_is_gone;  ->  level->orders -= 1;
+caught by books_san          fast_book.hpp: uint32_t orders; uint64_t shares;  ->  uint32_t orders; uint32_t shares;
+caught by books_san          fast_book.hpp: return sell ? ~price : price;  ->  return price;
+caught by books_san          fast_book.hpp: return sell ? ~price : price;  ->  return sell ? price : ~price;
+caught by books_san          fast_book.hpp: return stock * 2 + sell;  ->  return stock * 2;
+caught by books_san          fast_book.hpp: return stock * 2 + sell;  ->  return (stock & 0x3FFF) * 2 + sell;
+caught by books_san          fast_book.hpp: check_new(m.new_ref, m.shares);  ->  (removed)
+caught by books_san          fast_book.hpp: check_new(m.new_ref, m.shares); remove(old);  ->  remove(old); check_new(m.new_ref, m.shares);
+caught by books_san          fast_book.hpp: insert({m.new_ref, m.stock, sell, m.price, m.shares});  ->  insert({m.old_ref, m.stock, sell, m.price, m.shares});
+caught by books_san          fast_book.hpp: insert({m.new_ref, m.stock, sell, m.price, m.shares});  ->  insert({m.new_ref, m.stock, false, m.price, m.shares});
+caught by books_san          fast_book.hpp: bool sell = old->sell; check_new(m.new_ref, m.shares); remove(old);  ->  check_new(m.new_ref, m.shares); remove(old); bool sell = old->sell;
+caught by books_san          fast_book.hpp: if (shares == o->shares) return remove(o);  ->  (removed)
+caught by books_san          fast_book.hpp: if (shares == 0 || shares > o->shares) fail  ->  if (shares > o->shares) fail
+caught by books_san          fast_book.hpp: if (shares == 0 || shares > o->shares) fail  ->  if (shares == 0) fail
+caught by books_san          fast_book.hpp: o->shares -= shares;  ->  (removed)
+caught by books_san          fast_book.hpp: if (o->stock != stock) fail("another stock owns order ", ref);  ->  (removed)
+caught by books_san          fast_book.hpp: if (!o) fail("unknown order ", ref);  ->  static Order none; if (!o) return &(none = {ref, stock, false, 1, 1});
+caught by books_san          fast_book.hpp: if (shares == 0) fail("0 shares in new order ", ref);  ->  (removed)
+caught by books_san          fast_book.hpp: if (m.side != 'B' && m.side != 'S') fail  ->  if (m.side == 0) fail
+caught by books_san          fast_book.hpp: if (ref >= REF_LIMIT) fail("too large: order number ", ref);  ->  (removed)
+caught by books_san          fast_book.hpp: if (ref >= REF_LIMIT) fail  ->  if (ref > REF_LIMIT) fail
+caught by books_san          fast_book.hpp: uint64_t ref : 47;  ->  uint64_t ref : 46; uint64_t spare : 1;
+caught by books_san          fast_book.hpp: if (orders_.find(ref)) fail("already in use: order number ", ref);  ->  (removed)
+caught by books_san          fast_book.hpp: void on(const itch::ExecutedAt& m) { reduce(m.stock, m.ref, m.shares);  ->  void on(const itch::ExecutedAt& m) { if (m.printable == 'Y') reduce(m.
+caught by books_san          fast_book.hpp: levels[levels.size() - 1 - i];  ->  levels[i];
+caught by books_san          reference_book.hpp: value = value * 256 + byte;  ->  value = value * 255 + byte;
+caught by books_san          reference_book.hpp: if (left == 0) remove(found);  ->  (removed)
+caught by books_san          reference_book.hpp: case 'A': case 'F':  ->  case 'A':
+caught by books_san          reference_book.hpp: uint32_t(number(27, 4)), price = uint32_t(number(31, 4))  ->  uint32_t(number(31, 4)), price = uint32_t(number(27, 4))
+caught by books_san          reference_book.hpp: if (queue.empty()) side.erase(place.price);  ->  (removed)
+caught by books_san          reference_book.hpp: check_new(side, order, shares); prices  ->  prices
+caught by parser_san         itch.hpp: case 'F': // F is  ->  // F is
+caught by parser_san         itch.hpp: return uint64_t(u16(p)) << 32 | u32(p + 2);  ->  return u32(p + 2);
+caught by parser_san         itch.hpp: case 'U': return h.on(Replace{head(m), u64(m + 11), u64(m + 19), u32(m  ->  case 'U': return h.on(Replace{head(m), u64(m + 11), u64(m + 19), u32(m
+caught by parser_san         itch.hpp: case 'B': return h.on(BrokenTrade{head(m), u64(m + 11)});  ->  case 'B': return h.on(BrokenTrade{head(m), u64(m + 12)});
+caught by parser_san         itch.hpp: chr(m + 38)});  ->  chr(m + 39)});
+caught by parser_san         itch.hpp: n['I'] = 50;  ->  n['I'] = 49;
+caught by parser_san         itch.hpp: if (data.size() - at - 2 < length) break;  ->  (removed)
+caught by parser_san         itch.hpp: if (data.size() - at - 2 < length) break;  ->  if (data.size() - at - 2 <= length) break;
+caught by parser_san         itch.hpp: if (length != LENGTH[m[0]]) {  ->  if (LENGTH[m[0]] == 0) {
+caught by parser_san         itch.hpp: while (data.size() - at >= 2) {  ->  while (data.size() - at >= 1) {
+caught by parser_san         itch.hpp: if (length == 0) throw  ->  if (false) throw
+caught by parser_san         itch.hpp: have -= used;  ->  have = 0;
+caught by parser_san         itch.hpp: offset += used;  ->  (removed)
+caught by parser_san         itch.hpp: if (have) throw FormatError  ->  if (false) throw FormatError
+caught by check              check.hpp: last_type_ != 'S' || phase_ != 'C'  ->  false
+caught by check              check.hpp: last_type_ != 'S' || phase_ != 'C'  ->  phase_ != 'C'
+caught by check              check.hpp: bid[0].price >= ask[0].price;  ->  bid[0].price > ask[0].price;
+caught by check              check.hpp: if (best.first != place.price) p.not_best_price++; else if  ->  if
+caught by check              check.hpp: best.second.begin()->first != ref  ->  false
+caught by check              check.hpp: place.side == 'B' ? *levels.buy.rbegin() : *levels.sell.begin()  ->  place.side == 'B' ? *levels.buy.begin() : *levels.sell.begin()
+caught by check              check.hpp: if (n != n2 || !std::equal(a.begin(), a.begin() + n, b.begin()))  ->  if (false)
+caught by check              check.hpp: if (fast_.orders().size() != reference_.orders().size()) fail("differe  ->  (removed)
+caught by check              check.hpp: if (a != b) fail("levels differ in stock " + std::to_string(stock));  ->  (removed)
+caught by check              check.hpp: place.side == 'B' ? m.price <= place.price : m.price >= place.price  ->  place.side == 'B' ? m.price < place.price : m.price > place.price
+caught by check              check.hpp: fail("order only in the fast book: " + std::to_string(o.ref));  ->  return;
+caught by check              check.hpp: place.price != o.price ||  ->  place.price != o.price && false &&
+caught by check              check.hpp: std::max(a.displayed[0], a.displayed[1]) > a.shares  ->  a.displayed[0] > a.shares
+caught by check              check.hpp: std::max(a.displayed[0], a.displayed[1]) > a.shares  ->  a.displayed[0] + a.displayed[1] > a.shares
+caught by check              check.hpp: a.time > t.time ? a.time - t.time : t.time - a.time  ->  t.time - a.time
+caught by check              check.hpp: { second_reports++; continue; }  ->  second_reports++;
+caught by check              check.hpp: h.stock == 0 || h.stock % parts_ == part_  ->  h.stock % parts_ == part_
+caught by check              check.hpp: h.stock == 0 || h.stock % parts_ == part_  ->  true
+caught by check              volume.hpp: trade->stock == stock && trade->shares == shares  ->  trade->stock == stock
+caught by check              volume.hpp: if (other.stocks[i].symbol.c[0] || other.stocks[i].trades)  ->  if (other.stocks[i].trades)
+caught by check              check.hpp: if (h.time < now_) time_went_back++;  ->  (removed)
+caught by check              check.hpp: open->second.phase == phase_ && open->second.state == state.state  ->  true
+caught by check              check.hpp: if (messages % full_comparison_every == 0) compare_everything();  ->  (removed)
+caught by check              check.hpp: unknown_stock += other.unknown_stock;  ->  (removed)
+caught by check              check.hpp: wrong_symbol += other.wrong_symbol;  ->  (removed)
+caught by check              check.hpp: orders_left += other.orders_left;  ->  (removed)
+caught by check              check.hpp: if (phase_ != 'Q' || state_[stock].state != 'T') return;  ->  if (state_[stock].state != 'T') return;
+caught by check              check.hpp: if (phase_ != 'Q' || state_[stock].state != 'T') return;  ->  if (phase_ != 'Q') return;
+caught by check              check.hpp: || found->second.stock != stock) return;  ->  ) return;
+caught by check              check.hpp: || distance(*nearest) > 10'000'000  ->  (removed)
+caught by check              check.hpp: for (uint16_t stock : stocks) watch_crossed(stock);  ->  (removed)
+caught by check              check.hpp: return std::pair(c.start, c.stock);  ->  return c.start;
+caught by check              check.hpp: for (auto [side, price] : touched_) if (fast_.at(stock, side, price) !  ->  (removed)
+caught by check              check.hpp: if (!touched_.empty()) touched_.push_back({touched_[0].side, m.price})  ->  (removed)
+caught by check              main.cpp: failed += n != 0;  ->  (removed)
+caught by check              main.cpp: if (failed) throw  ->  if (false) throw
+caught by check              main.cpp: if (stock.test || !stock.total()) continue;  ->  if (!stock.total()) continue;
+caught by check              main.cpp: if (s.test) { tests += s.total(); continue; }  ->  (removed)
+caught by parser_san         itch.hpp: if (z_.avail_in == 0 && !part_done_) fail  ->  if (false) fail
+caught by parser_san         itch.hpp: if (part_done_) inflateReset(&z_);  ->  if (part_done_) break;
+caught by parser_san (hangs) itch.hpp: if (code != Z_OK && code != Z_STREAM_END) fail  ->  if (false) fail
+caught by check              volume.hpp: if (trade->broken) continue;  ->  (removed)
+caught by check              volume.hpp: stocks[trade->stock].trades--;  ->  (removed)
+caught by check              volume.hpp: m.authenticity == 'T'  ->  false
+caught by check              volume.hpp: if (m.printable == 'Y') count  ->  if (true) count
+caught by check              volume.hpp: - broken; }  ->  ; }
+caught by check              volume.hpp: if (m.type == 'C') stocks  ->  if (m.type != 'C') stocks
+113 of 113 planted bugs were caught

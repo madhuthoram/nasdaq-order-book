@@ -1,0 +1,18 @@
+orders 140270523
+highest order number 308631072
+most orders alive at one time 1924078
+most price levels on one side of a stock 4226
+most pages of 1024 orders with at least one alive 163541 = 2679 MB
+25% of orders are gone before this many newer ones came: 365
+50% of orders are gone before this many newer ones came: 8660
+75% of orders are gone before this many newer ones came: 65168
+90% of orders are gone before this many newer ones came: 340549
+95% of orders are gone before this many newer ones came: at least 1000000
+99% of orders are gone before this many newer ones came: at least 1000000
+25% of new orders have at most this many better prices on their side: 0
+50% of new orders have at most this many better prices on their side: 1
+75% of new orders have at most this many better prices on their side: 6
+90% of new orders have at most this many better prices on their side: 17
+95% of new orders have at most this many better prices on their side: 36
+99% of new orders have at most this many better prices on their side: 162
+new orders with fewer than 16 better prices: 89.2%

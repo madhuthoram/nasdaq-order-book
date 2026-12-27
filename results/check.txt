@@ -1,0 +1,62 @@
+messages                                                                        268744780
+  type A                                                                        117145568
+  type C                                                                            99917
+  type D                                                                        114360997
+  type E                                                                          5722824
+  type F                                                                          1485888
+  type H                                                                             8966
+  type I                                                                          4024315
+  type J                                                                               34
+  type K                                                                                3
+  type L                                                                           215161
+  type P                                                                          1218602
+  type Q                                                                            17836
+  type R                                                                             8906
+  type S                                                                                6
+  type U                                                                         21639067
+  type V                                                                                1
+  type X                                                                          2787676
+  type Y                                                                             9013
+comparisons after an order message: best 5 levels, changed levels, depth        263241937
+full comparisons of every order and level                                              27
+orders left at the end                                                                  0
+timestamps that went back                                                               0
+orders for a stock that is not in the directory                                         0
+orders whose symbol differs from the directory                                          0
+market hours: trades at the display price (E)                                     5683178
+  not at the best price                                                                 0
+  at the best price but not the first order there                                       0
+market hours: trades at another price (C, printable)                                91402
+  order was not at the best price                                                       0
+  at the best price but not the first order there                                   78518
+all day: trades at another price that was not better than the price shown               0
+not printable: second report of a trade that was counted                             4324
+not printable: part of an auction                                                    4185
+  longest time between such a trade and its auction, in microseconds                 1214
+  auctions smaller than the displayed orders they used                                  0
+not printable: not explained                                                            0
+market hours: crossed or locked later than 10 ms after a halt                           0
+after hours, stock state H               locked        0  crossed        4  longest 14399.999948 s
+before hours, stock state H              locked        0  crossed        2  longest 5349.070830 s
+market hours, stock state H              locked        1  crossed        6  longest 23399.999996 s
+market hours, stock state P              locked        8  crossed       18  longest 1489.999715 s
+market hours, stock state Q              locked        1  crossed        2  longest 622.633141 s
+market hours, stock state T              locked        2  crossed       20  longest 0.001214 s
+system closed, stock state H             locked        0  crossed        1  longest 0.050822 s
+real stocks in the directory                                                         8872
+real stocks that traded                                                              7741
+shares traded in real stocks                                                    969871648
+  displayed orders (E)                                                          695548623
+  displayed orders at another price (C, printable)                               11739629
+  hidden orders (P)                                                             148523549
+  auctions (Q)                                                                  114059847
+  taken back (B)                                                                        0
+  not counted: C, not printable                                                   3754270
+shares traded in Nasdaq's own test stocks                                         1144371
+broken trades                                                                           0
+  part of an auction: volume not changed                                                0
+  that match no earlier trade                                                           0
+match numbers used twice                                                                0
+fingerprint of all stocks                                                  52c4a4434d0e5901
+the two books agreed everywhere
+all other checks passed
